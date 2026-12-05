@@ -19,10 +19,13 @@ jobs:
     - name: Set up Go
       uses: actions/setup-go@v4
       with:
-        go-version: '1.20'
+        go-version-file: go.mod
 
     - name: Build
       run: go build -v ./...
 
     - name: Test
+      run: go test ./...
+
+    - name: Show formatting differences
       run: gofmt -d */*.go

@@ -15,7 +15,7 @@ Due to various reason, it is not alway easy to convert JSON restAPIs into hyperm
 
 ## Usage
 
-* Make sure you have go compiler and Launch `make all`.
+* Install Go 1.26.11 or later and run `make all`.
 * Enter example subdirectory and launch http server by `./main`.
 * Open `http://localhost:8080` in browser.
 
