@@ -17,7 +17,7 @@ GO_BUILD := $(GO) build $(EXTRA_FLAGS) -ldflags "$(LDFLAGS_COMMON)"
 .DEFAULT: all
 
 .PHONY: all
-%/main: %/main.go
+%/main: %/main.go HTMX_VERSION HTMX_EXT_VERSION NUNJUCKS_VERSION BOOTSTRAP_VERSION
 	$(GO_BUILD) -o $@ $@.go
 
 .PHONY: all
